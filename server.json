@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zvmzaretsky/validation-suite",
+  "description": "Validation suite: EU VAT (VIES), IBAN mod-97, email (MX+disposable), geo place lookup, VIN decode.",
+  "title": "FabTally Valid",
+  "repository": {
+    "url": "https://github.com/zvmzaretsky/validation-suite-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://valid.fabtally.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://valid.fabtally.com/mcp"
+    }
+  ]
+}

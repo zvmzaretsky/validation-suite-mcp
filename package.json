@@ -1,0 +1,16 @@
+{
+  "name": "fabtally-valid-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for FabTally Valid: a developer validation suite — validate-vat (EU VAT format/checksum + live VIES lookup returning registered name/address), validate-iban (mod-97 checksum + country + bank-code extraction), validate-email (syntax + live MX/DNS + disposable-domain detection + role flag, no storage/SMTP), geo-lookup (country/subdivision/city reference lookup over a bundled open dataset, no per-day limits), decode-vin (format/check-digit + NHTSA vPIC make/model/year). All paid ($0.001-$0.003/call); paid tools relay the x402 challenge (USDC on Base) to pay-and-retry. Holds no private key.",
+  "keywords": ["mcp", "model-context-protocol", "validation", "vat", "vies", "iban", "email", "mx", "disposable-email", "geo", "geonames", "vin", "nhtsa", "x402", "agent-tools"],
+  "type": "module",
+  "license": "MIT",
+  "author": "Sunstone Soft (fabtally.com)",
+  "homepage": "https://valid.fabtally.com",
+  "bin": { "fabtally-valid-mcp": "./index.js" },
+  "main": "index.js",
+  "files": ["index.js", "http.js", "lib.js", "README.md"],
+  "scripts": { "start": "node index.js", "start:http": "node http.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.12.0", "zod": "^3.23.8" }
+}
